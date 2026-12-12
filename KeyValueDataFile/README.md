@@ -1,18 +1,18 @@
 # data.kv
 
-Format: `name{key[value],key[value]}` (unique block `name`s, back-to-back blocks with no spaces or newlines between them).
+Format: "name{key[value],key[value]}" (unique block "name"s, back-to-back blocks with no gaps between them).
 
-## Add the icon on macOS
-1. Open `kvIcon.png` in Preview, then press `Cmd+A` and `Cmd+C`.
-2. Select `data.kv` in Finder and press `Cmd+I`.
-3. Click the small icon in the top-left corner of the Info window and press `Cmd+V`.
+## macOS icon
+1. Open "kvIcon.png" in Preview, then copy with "Cmd+A" and "Cmd+C".
+2. Pick "data.kv" in Finder and hit "Cmd+I".
+3. Select the tiny top-left preview icon and paste with "Cmd+V".
 
-## Add the icon on Windows
-Windows assigns custom icons by file extension (`.kv`) or folder rather than pasting onto a single data file.
-1. Convert `icon.png` to `icon.ico` (for example, in GIMP or an `.ico` converter).
-2. Open File Types Manager (or add `DefaultIcon` under `HKEY_CURRENT_USER\Software\Classes\.kv` in Registry Editor) and set the default value to the full path of `icon.ico`.
+## Windows icon
+Windows links icons to the ".kv" extension rather than one file.
+1. Turn "kvIcon.png" into "kvIcon.ico" using an icon converter or GIMP.
+2. Point the "DefaultIcon" key under "HKEY_CURRENT_USER\Software\Classes\.kv" (or use File Types Manager) to the full path of "kvIcon.ico".
 
-## Add the icon on Linux
-Linux desktops assign icons by MIME type or on a single file in the file manager.
-1. Single file (GNOME Files / Nautilus): right-click `data.kv`, open **Properties**, click the icon preview, and pick `icon.png`.
-2. All `.kv` files: register a custom MIME type for `*.kv` pointing to `icon.png` in `~/.local/share/mime/packages/` and `~/.local/share/icons/`, then refresh the MIME and icon caches.
+## Linux icon
+Linux desktops map icons per file or by MIME rule.
+1. Single file (GNOME Files): open **Properties** on "data.kv", click its icon, and choose "kvIcon.png".
+2. All ".kv" files: add a "*.kv" MIME rule using "kvIcon.png" inside "~/.local/share/mime/packages/" and "~/.local/share/icons/", then update both caches.
